@@ -1,0 +1,12 @@
+{
+    "name": "Sales Pipeline",
+    "module": "Super-crm-b1a029c2",
+    "doctype": "DocType",
+    "fields": [
+        {
+            "fieldname": "title",
+            "fieldtype": "Data",
+            "label": "Title"
+        }
+    ]
+}
